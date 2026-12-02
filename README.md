@@ -138,10 +138,3 @@ SmartShop AI در وضعیت **MVP نمایشی (Minimum Viable Product)** قر�
 - نیلوفر خواجه‌افضلی
 
 ---
-
-\<p align="center">
-&#x20; \<strong>SmartShop AI\</strong>\<br>
-&#x20; \<em>از یک درخواست ساده تا یک پیشنهاد هوشمند\</em>
-\</p>
-
-\</div>
