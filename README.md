@@ -1,4 +1,4 @@
-&#x20;\<div dir="rtl">
+
 
 # 🛍️ SmartShop AI
 
