@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartShop AI | دستیار خرید هوشمند</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <div class="brand-icon">S</div>
+            <div>
+                <h2>SmartShop <span>AI</span></h2>
+                <small data-fa="دستیار خرید هوشمند"
+                       data-en="Smart Shopping Assistant">
+                    دستیار خرید هوشمند
+                </small>
+            </div>
+        </div>
+
+        <button id="languageBtn" class="language-btn">EN</button>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="status">
+                <span class="status-dot"></span>
+                <span data-fa="هوش مصنوعی آماده پاسخگویی است"
+                      data-en="AI assistant is ready">
+                    هوش مصنوعی آماده پاسخگویی است
+                </span>
+            </div>
+
+            <h1 data-fa="خرید هوشمند، انتخاب آسان‌تر"
+                data-en="Shop Smarter, Choose Better">
+                خرید هوشمند، انتخاب آسان‌تر
+            </h1>
+
+            <p data-fa="نیازت رو بگو؛ بهترین محصولات رو متناسب با بودجه‌ات پیدا می‌کنیم."
+               data-en="Tell us what you need. We'll find products that fit your budget.">
+                نیازت رو بگو؛ بهترین محصولات رو متناسب با بودجه‌ات پیدا می‌کنیم.
+            </p>
+        </section>
+
+        <section class="chat-box">
+
+            <div class="chat-header">
+                <div class="assistant-avatar">AI</div>
+                <div>
+                    <strong>SmartShop Assistant</strong>
+                    <small data-fa="آنلاین و آماده راهنمایی"
+                           data-en="Online and ready to help">
+                        آنلاین و آماده راهنمایی
+                    </small>
+                </div>
+            </div>
+
+            <div id="chatMessages" class="chat-messages">
+                <div class="message assistant-message">
+                    <div class="bubble"
+                         data-fa="سلام! 👋 من دستیار خرید هوشمند شما هستم. دنبال چه محصولی می‌گردی؟ بودجه و سلیقه‌ات رو هم بهم بگو."
+                         data-en="Hello! 👋 I'm your smart shopping assistant. What are you looking for? Tell me your budget and preferences too.">
+                        سلام! 👋 من دستیار خرید هوشمند شما هستم.
+                        دنبال چه محصولی می‌گردی؟ بودجه و سلیقه‌ات رو هم بهم بگو.
+                    </div>
+                </div>
+            </div>
+
+            <div class="suggestions">
+                <button class="suggestion"
+                    data-message="یک هدفون برای موسیقی تا ۵ میلیون تومان می‌خواهم">
+                    🎧 هدفون تا ۵ میلیون
+                </button>
+
+                <button class="suggestion"
+                    data-message="یک وسیله کاربردی برای خانه پیشنهاد بده">
+                    🏠 وسیله خانه
+                </button>
+
+                <button class="suggestion"
+                    data-message="یک کتاب برنامه‌نویسی خوب می‌خواهم">
+                    📚 کتاب برنامه‌نویسی
+                </button>
+            </div>
+
+            <form id="chatForm" class="chat-input-area">
+                <input
+                    id="userInput"
+                    type="text"
+                    autocomplete="off"
+                    placeholder="مثلاً یک لپ‌تاپ تا ۵۰ میلیون می‌خواهم..."
+                    data-fa-placeholder="مثلاً یک لپ‌تاپ تا ۵۰ میلیون می‌خواهم..."
+                    data-en-placeholder="e.g. I need a laptop under 50 million Toman..."
+                    required
+                >
+
+                <button id="sendBtn" type="submit">
+                    <span data-fa="ارسال" data-en="Send">ارسال</span>
+                    <span>➤</span>
+                </button>
+            </form>
+
+            <div class="disclaimer"
+                 data-fa="پیشنهادها بر اساس محصولات نمونه موجود در فروشگاه هستند."
+                 data-en="Recommendations are based on the sample product catalog.">
+                پیشنهادها بر اساس محصولات نمونه موجود در فروشگاه هستند.
+            </div>
+
+        </section>
+
+        <footer>
+            SmartShop AI © 2026
+        </footer>
+
+    </main>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
